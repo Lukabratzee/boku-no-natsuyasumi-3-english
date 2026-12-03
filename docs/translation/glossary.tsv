@@ -1,0 +1,80 @@
+ja	en	kind	note	status
+おば	Aunt	speaker	the boy's aunt (おばちゃん in speech)	proposed
+おじ	Uncle	speaker	the boy's uncle (おじちゃん); calls the boy's father アニキ	proposed
+おとうさん	Dad	speaker	the boy's father	proposed
+緑	Midori	speaker/name	cousin, same grade as the boy	proposed
+日向	Hinata	name	the baby cousin	proposed
+ひなたん	Hina-tan	name	nickname for Hinata	proposed
+アニキ	big bro	term	uncle's word for the boy's father	proposed
+ボク	{name}	placeholder	player name placeholder <8003>…<8007><8007>: keep as {name}. Plain ボク in menu text (item descriptions etc.) is just I/me, never {name}	fixed
+勇人	Hayato	speaker/name	evidence: M_A04007:88cc:54 勇人「俺様はハヤト　いさましい人って書くんだぜ」; EBOOT debug names REI / HAYATO / MIDORI; nickname parts ハヤ…	proposed
+礼	Rei	speaker/name	evidence: insect nickname parts レイウスバ / ハヤウスバ / ミドウスバ (Rei / Haya-to / Mido-ri + usuba); EBOOT debug names REI / HAYATO / MIDORI	proposed
+じいちゃ	Grandpa	speaker	the cousins' grandfather (the farm's former owner); calls himself じいちゃん, the boy calls him おじいちゃん; EBOOT debug list: 15 Jiji	proposed
+良	Ryo	speaker/name	Granny's (おばあ) eldest son in Sapporo (Hiragishi); audio-proven in disc voice clips voice/155040_01.sgb ("りょうちゃんのこと") and voice/151110_01.sgb ("うちの長男のりょうさ")	proposed
+めぐみ	Megumi	speaker/name		proposed
+未知	Michi	speaker/name	Nagai Michi (永井未知 / ながいみち), a girl now living near Tokyo and Midori's friend; external character references establish the reading after the game data itself did not	proposed
+おばあ	Granny	speaker	大神のおばあちゃん (Granny Ogami): an elderly widow living alone at Ogami (おおがみ, voice/155040_00.sgb), son Ryo (良) in Sapporo (M_G06000, M_G09000); non-kin label	proposed
+運転手	Driver	speaker	a driver who comments on haiku	proposed
+イカ飯	Ikameshi	name	name of the young animal the boy raises and feeds milk (alternatives offered: こりぼん, スペシャルうしうし号); a name: never translate it as food	proposed
+雷おこし	thunder cracker	term	puffed-rice snack (カミナリ = thunder, オコシ = cracker in the pun)	proposed
+カナチョロ	lizard	term	children's word for grass lizards (item:5:14 カナヘビでもトカゲでも、子どもにとってはカナチョロ)	proposed
+サクラマス	cherry salmon	term	fish that goes down to the sea and comes back	proposed
+ヤマメ	yamame	term	the same fish when it stays in the river	proposed
+絵日記	picture diary	term	the diary the boy writes each night	proposed
+うさぎおーいし、かの山	Chasing rabbits on that mountain...	lyric	Furusato (1914), line 1; sung by the aunt (ozicall:EV265110:26). Never invent lyrics	fixed
+こぶなつーりし、かの川	Fishing for carp in that river...	lyric	Furusato line 2	fixed
+ゆーめーは今も　めーぇぐぅりーて	Even now, I still dream of it...	lyric	Furusato line 3	fixed
+わすれがーたき　ふーるーさーと	The home I can never forget...	lyric	Furusato line 4 (ozicall:EV265110:28)	fixed
+カラスアゲハ	Karasu Ageha	insect	insect naming policy tier 2 (BATCH_CONTRACT.md): no verified English common name (lepidoptera.eu and BioLib list none for Papilio dehaanii); romanised	proposed
+カブトムシ	rhinoceros beetle	insect	insect naming policy tier 1: Trypoxylus dichotomus (Japanese rhinoceros beetle, Britannica / BioLib); already used in stage1_0011/0012	proposed
+ニホンザリガニ	Japanese crayfish	insect	insect naming policy tier 1: Cambaroides japonicus (IUCN Red List / BioLib: Japanese crayfish); already used in stage1_0015	proposed
+ノコギリクワガタ	Nokogiri Kuwagata	insect	insect naming policy tier 2 (Prosopocoilus inclinatus); romanised, split before generic クワガタ	proposed
+コクワガタ	Kokuwagata	insect	insect naming policy tier 2 (Dorcus rectus; 1-kanji prefix 小 kept attached; bug-sumo short form コクワ -> Kokuwa)	proposed
+オニクワガタ	Oni Kuwagata	insect	insect naming policy tier 2 (Prismognathus angularis; bug-sumo short form オニクワ -> Onikuwa)	proposed
+アカアシクワガタ	Akaashi Kuwagata	insect	insect naming policy tier 2 (Dorcus rubrofemoratus; bug-sumo short form アカアシ -> Akaashi)	proposed
+ヒメオオクワガタ	Hime Ookuwagata	insect	insect naming policy tier 2 (Dorcus montivagus; moraic prefix 大 -> Oo)	proposed
+スジクワガタ	Suji Kuwagata	insect	insect naming policy tier 2 (Dorcus striatipennis; bug-sumo short form スジクワ -> Sujikuwa)	proposed
+ミヤマクワガタ	Miyama Kuwagata	insect	insect naming policy tier 2 (Lucanus maculifemoratus; bug-sumo short form ミヤマ -> Miyama)	proposed
+オオクワガタ	Ookuwagata	insect	insect naming policy tier 2 (Dorcus hopei binodulosus; moraic prefix 大 -> Oo; bug-sumo short form オオクワ -> Ookuwa)	proposed
+アオカナブン	Ao Kanabun	insect	insect naming policy tier 2 (Rhomborhina unicolor); romanised, split before generic カナブン	proposed
+ノコギリカミキリ	Nokogiri Kamikiri	insect	insect naming policy tier 2 (Prionus insularis); romanised, split before generic カミキリ	proposed
+トラフカミキリ	Torafu Kamikiri	insect	insect naming policy tier 2 (Xylotrechus chinensis); romanised, split before generic カミキリ	proposed
+ミヤマカミキリ	Miyama Kamikiri	insect	insect naming policy tier 2 (Neocerambyx raddei); romanised, split before generic カミキリ	proposed
+ルリボシカミキリ	Ruriboshi Kamikiri	insect	insect naming policy tier 2 (Rosalia batesi); romanised, split before generic カミキリ	proposed
+オオルリオサムシ	Ooruri Osamushi	insect	insect naming policy tier 2 (Damaster gehinii; moraic prefix 大 -> Oo); split before generic オサムシ	proposed
+クロカタビロオサムシ	Kurokatabiro Osamushi	insect	insect naming policy tier 2 (Calosoma maximoviczi; bug-sumo short form クロカタビロ -> Kurokatabiro)	proposed
+エゾカタビロオサムシ	Ezokatabiro Osamushi	insect	insect naming policy tier 2 (Campalita chinense; bug-sumo short form エゾカタビロ -> Ezokatabiro)	proposed
+エゾマイマイカブリ	Ezo Maimaikaburi	insect	insect naming policy tier 2 (Damaster blaptoides rugipennis); split after regional prefix エゾ	proposed
+ウスバカマキリ	Usuba Kamakiri	insect	insect naming policy tier 2 (Mantis religiosa; kept romanised to match nickname parts レイウスバ/ハヤウスバ/ミドウスバ)	proposed
+オオカマキリ	Ookamakiri	insect	insect naming policy tier 2 (Tenodera sinensis; moraic prefix 大 -> Oo; bug-sumo short form オオカマ -> Ookama)	proposed
+ジェットサイダーの王冠	Jet Cider bottle cap	term	collectible caps (国旗シリーズ = Flag Series); acquisition line: Got a Jet Cider bottle cap: Flag Series, <country>!	proposed
+男爵いも	danshaku potatoes	term	the game explains it: round potatoes (M_A03200:446a7:52)	proposed
+イトウ	taimen	term	giant Hokkaido salmonid (not iwana)	proposed
+桃の川	Peach River	place	meaning needed: 桃の川なのに、桜？ joke (M_A04003:36ef2)	proposed
+ヒリヒリ岳	Mount Hirihiri	place	katakana, romanised	proposed
+こりぼん	Koribon	name	one of the names offered for the boy's calf (with イカ飯, スペシャルうしうし号)	proposed
+スペシャルうしうし号	Special Ushiushi-go	name	calf name option; romanised like Ikameshi	proposed
+いただきます	let's eat	term	meal start; いただきます係 = in charge of saying let's eat	proposed
+きもだめし	test of courage	term	night dare event	proposed
+おとうさん (in the aunt's speech)	Grandpa	term	the aunt's おとうさん = her father-in-law (明日はおとうさんの給料日 -> Grandpa's last payday); but おとうさんから電話 to the boy = his dad: check context	proposed
+猪茂別	Imobetsu	place	neighboring town modeled on Kimobetsu; audio-proven in disc voice clip voice/085010_00.sgb ("いもべつの国道沿いに")	proposed
+花詩	Hanauta	place	the town: confirmed in the text, おじ「花詩に雪が降るのは…」 is answered by ハナウタって、どこ？ / ここのことだよ (M_A04202:3ac0:20-26)	proposed
+大神	Ogami	place/name	大神のおばあちゃん (Granny Ogami) / Mrs. Ogami (大神鈴); audio-proven in disc voice clip voice/155040_00.sgb ("おおがみさんとこの息子さん")	proposed
+花咲	Hanasaki	name	the glass-artist neighbour (お隣の花咲さん); standard reading of the surname, kanji only in the text	proposed
+はるみ	Harumi	speaker/name	kana in the text; goes back to Otaru	proposed
+ウッタラ湖	Lake Uttara	place	katakana	proposed
+奥の淵	the Deep Pool	place	奥の淵ってところ; descriptive place name	proposed
+キックラセンキ	kikkurasenki	term	dialect for ギックリ腰 (strained back); kept because the next lines explain it	proposed
+おばんです	obandesu	term	Hokkaido evening greeting; kept romanised with a gloss for the greeting joke (M_A04007:2f9cc)	proposed
+ウーテイ山	Mount Utei	place	katakana, romanised	proposed
+健太郎	Kentaro	name	a runaway sheep (M_A04101:48076); standard reading	proposed
+王様	the King	name	the boy's name for the woolly sheep (sheared: the King turned into a servant)	proposed
+ピロシキ	Piroshki	name	an animal Midori brushes in front of the house (katakana)	proposed
+雪野内	Yukinonai	place	town at the foot of the mountain; audio-proven in disc voice clip voice/145040_01.sgb ("麓のゆきのないの街から")	proposed
+楡杏寺	Yuuanji	place	Rei's family temple (楡杏寺); audio-proven in disc voice clips voice/095040_05.sgb and voice/065041_08.sgb ("ゆうあんじ")	proposed
+保田	Yasuda	name	Midori's homeroom teacher (Ms. Yasuda / 保田先生, Yasuda-cchi / 保田っち); audio-proven in disc voice clips voice/280330_00.sgb and voice/040710_07.sgb ("やすだ")	proposed
+ゆるくない	yurukunai	term	Hokkaido dialect: tough; kept romanised because the boy asks what it means (M_A07203:641b3)	proposed
+雪虫	snow bugs	term	white fluffy bugs at the start of winter	proposed
+ねんねんころりよ	Nennen korori yo, okorori yo...	lyric	traditional Edo lullaby (M_A08200:3d176): first line kept romanised, never invented lyrics	fixed
+裕美	Hiromi	name	the haiku-writing milk-truck driver (運転手); confirmed: {name}「ねぇ、裕美って誰？」 is answered by 運転手「へっ？　俺の名前だよ」 (M_E01000:52da:182-184), and the EBOOT debug name list has 13 Hiromi. Haiku signatures: - Hiromi. File 9 row d797ef3e74 (blocked before this was confirmed) is now unblocked	proposed
+オガる	ogaru	term	Hokkaido dialect: to grow; kept romanised with an inline gloss (the boy asks about it)	proposed

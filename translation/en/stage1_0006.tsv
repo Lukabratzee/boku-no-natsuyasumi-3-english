@@ -1,0 +1,200 @@
+#key	en
+e9ef1a983b	Grandpa: Herring with every meal, herring for work away from home,<p146>back then even the fertilizer for the fields around here was all herring.
+e636563211	{name}: Grandpa, back when you were born,<p8d>what was Hokkaido like?
+cb1bd641cc	Grandpa: Well, basically, there was nothing at all.
+a3c2eff70a	Grandpa: Even when you finally got some land,<pab>it was too cold for crops to grow,<pbf>and we had a hard time even getting enough to eat.
+670d093156	{name}: Hey, Grandpa, were you a dairy farmer too?
+0c88eaaee5	Grandpa: Yep, Grandpa was the master of this farm to begin with.<p15f>Now your uncle's here and we've got more and more machines,<pdb>so it's gotten a bit easier than before.<pa5>So these days I mostly help out at the farm co-op and the town ranch.
+1d475eff69	Grandpa: It may be a bit easier,<paa>but it's still hard work.
+07bb165787	Grandpa: {name}, what are you doing for your summer vacation project?
+2c4cab4947	{name}: I brought my insect collecting set.
+af1a22b37f	Grandpa: Is that so? That's nice.
+84f6f57114	{name}: Grandpa, you asked me the same thing just now.
+1bd55074e0	Grandpa: Huh? Did I?
+e960d4acdd	Midori: Once Obon's past, swimming's out, just like I said!
+f7a988de2c	{name}: Back home you can swim till the end of August.
+71443f92a7	Midori: Then it's not that different from here.
+b29b5a67a6	{name}: But the water in Hokkaido is too cold.
+c537e7b724	{name}: But the bath is nice and warm.
+6f61580cc9	Midori: Yeah... huh?
+fe8090afb0	Midori: You just did something tickly, didn't you!
+62a51e3f44	{name}: Huh... I didn't do anything.
+71af2c7d6d	Midori: I've had it! I'm getting out!
+b494b3c5c2	{name}: Oh, it was bubbles coming up from the boiler.
+2a8db7dbe0	Uncle: That's awfully sudden.
+c1c7170e75	Aunt: She's against it, isn't she?
+d338a1ee0d	Granny: Of course.
+bae1c6632a	Granny: What? Thought you'd round up some reinforcements,<p88>so you came to the Yoshimotos' place?
+9bb7d14033	Aunt: Granny, you see...
+12e84c7cef	Granny: Land that's been kept since Grandpa's day, and all that,<pd2>that's got nothing to do with me.<p61>I live here because I want to live here.<pb8>I've got plenty of food,<p70>and I want for nothing.
+df4899df00	Granny: So, what about it?
+027e5344c7	It's a sparkling clean bathroom. There's a big boiler attached to the side of the tub.
+baac524b8f	Take a bath?|Days since your last bath: {num}
+f0035224e9	Got a Jet Cider bottle cap: Flag Series, Kingdom of Tonga!
+8fa3800922	There's a huge pile of laundry.
+0954c3827a	A note says: Check the bath fire before going to bed...
+c94d585f3d	Got a Jet Cider bottle cap: Flag Series, Kingdom of Norway!
+358019456f	There's a clock. Borrow it?
+710274f9a9	I decided to borrow this clock for a while.
+099bc0a74f	Return the clock?
+31c14db643	I returned the clock.
+4650392bf3	It's what they call an open-collar shirt. Probably Grandpa's taste.
+327800789a	There's a Go board and stones. Must be Grandpa's hobby.
+8f93cf85c2	There are lots of samurai-era novels. They've got to be Grandpa's.
+3cba80acc5	An old chair is upside down. Why is it upside down?
+d745f04e8e	This seems to be a storage room. In the back, there are many metal containers for milk lined up.
+9603bc2ace	All sorts of things are cluttered and piled up.
+ffdeab2657	Uncle: {name}, I hear a bear showed up nearby,<pd3>so be careful when you go anywhere far.
+516aacd2d6	Uncle: When you go into the mountains,<p64>it's good to take something that makes noise.
+e045361ba5	{name}: Uncle, you and everyone always look so busy.
+ca17256e44	Uncle: Yeah, we're always busy.
+b468efa096	Uncle: Because we work with living things.<p72>There's plenty of work 365 days a year.
+7c9964e11c	Uncle: We start work early every morning.
+f871b381ac	{name}: How early?
+3161b7959c	Uncle: This time of year, about 5:30.<paa>Every morning there's cleaning, changing the bedding straw, feeding, milking...<p107>it's quite a lot of work, you know.
+844e445d0c	Uncle: Plus we have to cut grass outside<p7b>and make feed in the silo.
+1da726a04c	Uncle: {name}, you get really hungry out here, don't you?
+b8ae8eebd1	Uncle: The weight of grass a cow eats in a day<pa7>is about the same as the weight of milk it gives.
+3fa9a4babe	{name}: Huh? The amount they eat and the amount they produce are the same?
+ca306b48b2	Uncle: Exactly!<p31> Well, they also drink a lot of water.
+43be1a338a	Uncle: Depending on how good their feed is,<p8a>a cow's milk changes in taste and amount, too.
+1969157adc	{name}: Uncle, what is this machine?
+9ff978746f	Uncle: Ah, this machine carries straw bedding and manure and gathers them in one place.
+91e2d5a0de	{name}: Hmm.
+fe87df6bc4	Uncle: In winter it sometimes freezes and won't work,<p79>but the rest of the year it's super handy.<p9b>The bedding and manure it carries out get fermented outside into fertilizer<pe2>for the fields of dent corn the cows eat.
+7f6d7de7ba	Uncle: The bedding straw underneath is wheat chaff.<pc7>It's the leftover wheat stalks.
+2ad11337c7	Uncle: Oh right, {name}, there's a conveyor belt there,<pd3>but it seems to be a bit broken.
+7f74c9243e	{name}: Broken?
+92545dbd3e	Uncle: Yeah. If you leave the power on, it can go haywire,<pf9>so don't you dare touch it.
+b303676d16	Uncle: Listen, you mustn't use the conveyor belt.
+84f924f20a	{name}: Uncle, what's that next to the entrance?
+880f9e7934	Uncle: Ah, that's called a silo.
+e175ead17f	{name}: A kairo? The warmer you put in your coat when it's cold?
+170b6ffa1c	Uncle: In there, we make the cows' feed.<p9f>Grass, and dent corn, a kind of corn for cows...<pb1>you put the corn in and seal the lid tight,<pbe>and it ferments like pickles into sour-smelling feed.<pf9>The cows just love it.
+9b32b92a50	{name}: Wow, so a silo's that amazing a thing.
+aacfa6f5e5	{name}: Uncle, can I go inside the silo?
+4fb135ab18	Uncle: No, no!<p54>There's machinery inside, and when the feed's being made it gives off gas,<pd7>so never, ever go in there.
+30d3d5f3ab	Got a Jet Cider bottle cap: Flag Series, Kingdom of Belgium!
+d981d79e0f	There's rock salt for the cows to lick.
+8a3f2d044a	{name}: Hey, Midori, have you liked cows ever since you were little?
+c3cf96acb3	Midori: Hmm, I don't know.<p8d>There were tons of cows around ever since I was really tiny,<pf4>so I've never even thought about it.
+e7e150118f	Midori: Hey, did you do your chores properly today?
+048380ba58	Midori: Really? I wonder...
+afb5d626b0	Midori: Well, don't forget to do them properly!<p99>My mom always says<p88>there's no such thing as a job that doesn't matter.
+ece880051e	{name}: Midori, do you always help out with the farm work?
+431fbf152d	Midori: Yep.<p58>Working with animals, there are no days off,<p9e>so it can't be helped.
+f69214e34d	Midori: Even after you go back home, when you drink milk,<pb2>think a little bit about how hard we work, okay?
+4b30c028c7	Midori: When I was little,<p72>I found out other kids' parents got Sundays off,<pbd>and was I ever surprised.
+cb0fb02fc3	{name}: Are you helping with work here today?
+488c36c8bf	Midori: That's right.
+4105abc70b	{name}: Helping with your parents' work, that's really good of you.
+d66ee0c159	Midori: Don't you help out?
+dad587dbf3	{name}: Nope, my dad's an office worker.
+d78cf4e40a	Midori: Then you don't help shovel snow either?
+f6e6ca52a6	{name}: What's shoveling snow?
+7cd7f6a030	{name}: My little sister and Koribon were born in the same month.
+4f4138ee10	{name}: My little sister and Ikameshi were born in the same month.
+e0e620a459	{name}: My little sister and Special Ushiushi-go<p96>were born in the same month.
+b96ceb78a2	Aunt: That's right.<p4f>But they were born on August 2nd and 27th,<pea>so the calf is the big sister by just 25 days.
+3c1dd8ae9d	{name}: Auntie, you're pretty particular sometimes.
+f3037d227f	Aunt: That's right.<p58>Around here, people like Auntie<p9f>are called shinkei-takari.
+bdafd309f4	{name}: Hey, Auntie, have you helped out on this farm ever since you were little?
+c03744a5b2	{name}: Hey, Auntie, have you loved cows ever since you were little?
+b879d67748	Aunt: Hmm, I wonder?<pc1>There were lots of cows around from the day I was born,<p98>so I've never even thought about it.
+18ee9d5386	{name}: Hey, what happens with the work here when it starts snowing?
+8d5122fcae	Aunt: In winter, shoveling snow from the cowshed entrance is hard work.<p111>You want to start early, but you shovel for thirty minutes,<pf4>and just when you finally make it to the cowshed,<pa5>the door's frozen and won't open unless you pour hot water on it...<pa8>That kind of thing happens.
+cb3fc7e232	{name}: Hey, Auntie, have you lived on this farm since you were little?
+75fe2a0213	Aunt: Yes, because I was born here.
+05a66f193e	Aunt: {name}, have you given the calf its milk yet today?
+d50da71bcb	Aunt: Is that so? Good for you!<pba>Keep it up, and don't forget tomorrow either, okay?
+b2c9a5ca84	Aunt: I see.<p99>Listen, they're living creatures, so never forget.<p112>There's no such thing as a job that doesn't matter.
+3027f731c8	Aunt: {name},<p4e>want me to tell you more of the names of the cows on our farm?
+2238900cb7	{name}: Yes! Tell me, tell me!
+1bf5c0a96c	Aunt: This one's Horus!<p76>The handsomest cow on our farm, but believe it or not, she's a lady.
+9b11638b08	{name}: I see...<p99>She looks kind of strong.
+8d11a2e472	Aunt: But she's not scary.<p7b>Cows all hate loud noises and are timid by nature,<p13d>and Horus is especially like that.
+11ab52a3db	Aunt: {name},<p47>want me to tell you more of our cows' names?
+7de91f5819	Aunt: This one's called Hanako.<pba>She has a kind of old-fashioned Japanese face, see? She's a really gentle girl.
+877cbb77c2	Aunt: Cows are so obedient they'll even do what a child tells them,<p13e>and this one's especially gentle.
+ef37e21b70	Aunt: {name},<p3a>want me to tell you the names of the cows on our farm?
+325bd9b610	Aunt: This one's Francois.<p64>She has a really cute smile.
+a02eb5fd9c	{name}: Cows smile?
+6756915d14	Aunt: That's right.<p66>When cows drink water or eat something unusual,<pd9>they sometimes break into a big grin.
+9100c8f946	Aunt: {name},<p42>want me to tell you the names of the cows on our farm?
+951195c0bb	Aunt: This one's called Antoinette.<pa8>She's the prettiest cow on the farm, but she's also the oldest.
+07e08e575d	{name}: How old is she?
+aa9467d3bc	Aunt: I think she's twelve.
+b0f81d4de6	{name}: So she's a bit older than me.
+831a22a67d	Aunt: Yes, that's right.
+c2832d25d0	Aunt: {name},<p3e>want me to tell you the names of the cows on our farm?
+20380c4f16	Aunt: First, this one's called Ribbon.<pb7>She's the mother of the calf that was born.<pa4>Cows usually thrash around when they give birth for the first time,<pd6>but Ribbon was nice and calm.
+6de5acb596	{name}: Hey, how much do cows weigh?
+963fa1dc56	Aunt: Hmm, about 500 kilos, I'd say.<pf9>She's this big already, but she isn't even three yet.
+184b88b560	{name}: What! Then I'm way older than her...
+4ed82200ce	Aunt: Heh heh, surprised you, huh?
+a2ffa01b48	Got some big clippers!
+f78625bdbb	There's a pile of fluffy sheep's wool.
+222d277d6f	There's a conveyor belt. It seems to only go one way; you can't get on from this side.
+e37868b7bb	Aunt: A fine baby girl!
+c02e81bf78	Uncle: Yeah, I thought it was still a bit early,<pab>but she came out safe and sound.
+f4fb89d549	Midori: What should we name her?
+b6f54f0e60	Aunt: Well, her mother's name is Ribbon...
+619b075e40	Aunt: She's Ribbon's child, so...
+589a0613f4	Aunt: What a nice name! I never would have thought of it.
+73bd6983a1	{name}: I had it as a station bento on the way here yesterday.
+09a861b10a	{name}: Yeah! Good name.
+dd4ee5ba19	Aunt: Then, {name}, since you're here anyway,<pa9>how about looking after this calf over summer vacation?
+71d0ad6b93	Uncle: Every day, don't forget: with that bucket-looking thing,<pb9>fetch milk from the tank.
+a74431c0b2	Aunt: Then you just give it to the calf.<pb9>She's a living creature, so do it every day without forgetting.
+490abb2f73	Uh-oh, this is serious!
+e3f6d34958	Got a milk bucket for the baby calf!
+fdcc411f6d	{name}: Here's your milk.
+d9a037c555	{name}: Were you hungry?
+9049e6fc89	{name}: You're pretty cute, you know.<p9d>But I'm cuter, so there.
+89b28c2622	Koribon drank the milk with all her might.
+7ba935f361	Ikameshi drank the milk with all her might.
+f307407a81	Special Ushiushi-go drank the milk with all her might, and then some.
+f23eca22ad	Looks like she's full now.
+87b1d7d9cd	There's a tank of milk. Drink some?
+989f98f404	There's a tank of milk for the baby calves. What will you do?
+acaca0dcb1	Looks like the tank is empty.
+3a638f846e	{name}: Alright, I just need to give this to Koribon!
+05506e0a91	{name}: Alright, I just need to give this to Ikameshi!
+da70c90f35	{name}: Alright, I just need to give this to Special Ushiushi-go!
+b8344db980	The bucket is full of milk. It can't hold any more.
+013f5688da	I put the baby calf's milk bucket under the udder.
+21d9927720	Looks like she's in a bad mood today.
+ace8d7bbd0	What will you do with Horus?
+11019d0ff8	{name}: Hello!
+353877553b	{name}: Hey, what are you doing?
+05b1918bbd	I couldn't massage her very well...
+8ea41fa763	Looks like no milk is coming out right now.
+0a1c90a87f	I guess that'll do for now...
+b0dfa14af0	The baby calf's bucket is full of milk.
+f73f0df209	Looks like she's given all her milk for today.
+6f2a5b0e8b	The milk bucket is full now. Let's give Koribon a drink.
+798a609568	The milk bucket is full now. Let's give Ikameshi a drink.
+2e0b7d57e7	The milk bucket is full now. Let's give Special Ushiushi-go a drink.
+aabcf82e99	There's a great big cow's rear end. It's really big.
+d123b1afae	What will you do with this cow?
+34f829cd1c	What will you do with Hanako?
+9fb79d8bcb	Looks like I squeezed too hard. This cow is very sensitive to pain.
+e0653feca1	Looks like I squeezed too hard again. With this cow, I'll press the button more lightly and gently.
+8e581a02fb	Looks like she laughed at me.
+f66bc3f285	What will you do with Francois?
+75bff62c83	What will you do with Antoinette?
+78809c6ddf	What will you do with the calf's mother?
+1617c68b1a	{name}: Why do they keep falling out of the nest?
+df264ae538	{name}: Listen, don't you ever fall out again!
+7222a4c186	{name}: Huh? Did it fall out of the nest again?
+ceb1e6be7d	{name}: Okay, now it'll be fine!
+3ee500855e	{name}: Whoa! The snake's back!
+787c02ee0a	{name}: I've got to stay calm after all.<p84>Hhh... haaa...<pae>Okay, staring contest!
+9a38fba3b6	{name}: I-I won't lose to you!
+09e73f4211	{name}: I did it! How about that!
+7ff1b93ce0	{name}: Huh? Did it fall out of the nest?
+7143313b4c	{name}: Okay, all set!
+2968e2b2a9	{name}: Whoa! A-a snake!
+629cda58a1	{name}: G-gotta stay calm.<p92>Hhh... haaa...<pa9>Okay, I'll get rid of it!
+93c7ebb975	{name}: Hiyah!
+2793981149	Got a Jet Cider bottle cap: Flag Series, Republic of Kenya!

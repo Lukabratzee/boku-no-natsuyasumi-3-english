@@ -1,0 +1,13 @@
+#file	description	status
+onmem/onmemdata.bin	onmemtex.tm2 HUD prompts and mm/cm units	reviewed
+onmem/sysimg.bin	desk, specimen, clothes, config, sumo, 75 kimarite banners, and autosave UI textures	reviewed
+submenu/diary/diary_d.bin.gzx	daytime diary speech bubbles, Back sign, and weekday stamps	reviewed
+submenu/diary/diary_n.bin.gzx	bedtime diary speech bubbles, Back sign, and weekday stamps	reviewed
+submenu/fish/fish.bin.gzx	fishing catch stat strip, rig wheel labels, and Back sign	reviewed
+submenu/item/item.bin.gzx	radio exercise stamp card, bag action signs, count tags, glass craft headers, and 50 bottle-cap headers	reviewed
+submenu/memory/img_memory_root.bin.gzx	memories menu Back sign and 3 English preview thumbnails	reviewed
+submenu/memory/okiniiri_top.bin.gzx	favorites menu Back sign	reviewed
+submenu/root/base.tm2	submenu desk speech bubbles	reviewed
+title/nameentry/nameentry.bin.gzx	picture diary sunflower cover and Done arrow	reviewed
+title/title/title.bin.gzx	title screen menu options	reviewed
+title/title/title_mrg.tm2.gzx	title screen merged menu options and subtitle	reviewed

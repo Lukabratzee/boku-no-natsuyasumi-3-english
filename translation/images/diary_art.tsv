@@ -1,0 +1,34 @@
+file	english	mask_boxes	label_box	hue	hue_tolerance	sat_min	value_max	ink	force_boxes	clone_boxes	fill_boxes
+submenu/diary/nikki046.tm2.gzx	TOP SECRET!	0,0,1,1	340,75,550,255	0	0	1	0	#7a185c			325,35,565,300>#e1dda5
+submenu/diary/nikki082.tm2.gzx	A cow from behind	25,40,280,345;650,0,848,345	28,60,270,160	0.98	0.08	0.10	0.96	#b55261	170,25,260,60
+submenu/diary/nikki083.tm2.gzx	Mr. and Mrs. Swallow	0,155,260,345;260,115,640,215;565,135,848,345	250,20,600,90	0.62	0.13	0.20	0.82	#174376
+submenu/diary/nikki084.tm2.gzx	Why is a chicken's comb red?	45,0,255,345;620,0,848,345	625,35,842,165	0.07	0.08	0.12	0.96	#a84b27	245,55,285,165
+submenu/diary/nikki085.tm2.gzx	The silo looks like a rocket	0,0,245,350;660,0,848,350	20,45,235,170	0.01	0.09	0.15	0.96	#b8462f
+submenu/diary/nikki087.tm2.gzx	Hay roll	90,0,445,110	100,8,435,82	0.51	0.10	0.15	0.70	#245e63
+submenu/diary/nikki088.tm2.gzx	Tank for kerosene	60,35,205,320;640,0,848,320	650,55,838,175	0.12	0.10	0.18	0.75	#55451f
+submenu/diary/nikki090.tm2.gzx	The wooden bear is a big eater	20,0,205,320;630,0,848,320	640,40,838,185	0.02	0.12	0.15	0.72	#70422d		78,300,175,335>20,0,117,35
+submenu/diary/nikki091.tm2.gzx	A giant's fork	40,15,250,340;625,0,848,345	635,55,838,180	*	0	0	0.38	#252525
+submenu/diary/nikki092.tm2.gzx	2 bamboo leaves make a crab	70,0,810,100	80,8,800,80	0.33	0.12	0.18	0.72	#234f25
+submenu/diary/nikki093.tm2.gzx	Does grass taste good?	210,0,360,190;55,145,195,290;650,0,805,315	35,20,330,125	0.31	0.12	0.15	0.68	#315b28
+submenu/diary/nikki094.tm2.gzx	Drying by the front door	40,80,185,345;695,80,848,345	700,45,842,180	*	0	0	0.45	#273d71
+submenu/diary/nikki095.tm2.gzx	Swirly mosquito coil	20,0,300,350;660,0,848,350	665,45,842,180	0.99	0.10	0.15	0.96	#b54b45
+submenu/diary/nikki071.tm2.gzx	Butterbur leaf hat	70,20,235,330;665,15,840,335	35,45,245,145	0.43	0.08	0.25	0.58	#246d69
+submenu/diary/nikki072.tm2.gzx	Tractor tire	70,170,205,340;680,20,830,340	650,45,835,145	0.09	0.08	0.25	0.50	#70552a
+submenu/diary/nikki073.tm2.gzx	Santa will be in trouble	115,10,270,220;620,10,840,345	20,45,245,170	*	0	0	0.62	#3c342c			565,275,640,345>#2f909e
+submenu/diary/nikki075.tm2.gzx	It's English!	665,10,840,330	650,45,835,145	0.99	0.10	0.18	0.90	#b54d42
+submenu/diary/nikki076.tm2.gzx	The summer stove looks lonely	5,0,230,345;660,0,840,345	25,45,235,175	0.60	0.13	0.15	0.68	#36566b
+submenu/diary/nikki078.tm2.gzx	Face in the wood grain	35,0,270,345;665,0,830,345	655,45,835,170	0.04	0.07	0.25	0.55	#863a25
+submenu/diary/nikki079.tm2.gzx	Shady spot	35,35,210,320	35,55,215,145	0.61	0.12	0.20	0.82	#3267a7
+submenu/diary/nikki080.tm2.gzx	Hard-working rice cooker	15,15,165,335;730,15,842,335	650,45,838,170	*	0	0	0.60	#282828			20,25,155,325>#c7c7c7;745,25,842,325>#c7c7c7
+submenu/diary/nikki081.tm2.gzx	Hay bed	10,0,190,345;680,0,845,345	25,45,215,145	0.99	0.10	0.15	0.92	#ba6651
+submenu/diary/nikki021.tm2.gzx	Where I can't see	5,15,250,310	40,30,200,100	0.55	0.15	0.20	0.85	#3a6fa0
+submenu/diary/nikki024.tm2.gzx	First place!	300,5,500,120	320,15,480,90	0.05	0.10	0.30	0.80	#5a3520
+submenu/diary/nikki027.tm2.gzx	ROAR!	20,130,200,270;620,140,800,280	650,130,800,210	0.02	0.08	0.40	0.70	#b53040
+submenu/diary/nikki038.tm2.gzx	White flag	580,0,750,100	600,5,730,80	0.05	0.08	0.10	0.50	#2a3a4a
+submenu/diary/nikki050.tm2.gzx	What song was that?	350,5,650,100	360,10,640,85	0.50	0.12	0.20	0.80	#3a5a7a
+submenu/diary/nikki052.tm2.gzx	Hinata & baby siblings	100,50,350,300;550,40,800,280	110,110,350,190	0.45	0.10	0.15	0.70	#3a5a8a			560,100,780,160>#6a4a2a
+submenu/diary/nikki055.tm2.gzx	Lonely grandpa	580,10,750,120	590,20,740,100	0.05	0.08	0.15	0.65	#6a4a2a
+submenu/diary/nikki056.tm2.gzx	Now I'm a big brother!	620,0,800,280	630,10,790,250	0.95	0.10	0.25	0.80	#a03040
+submenu/diary/nikki060.tm2.gzx	Haiku & hitchhike sound alike	10,10,300,280	20,20,280,260	0.55	0.12	0.15	0.75	#3a5a6a
+submenu/diary/nikki061.tm2.gzx	Licence card	50,10,750,140	60,20,740,120	0.99	0.10	0.15	0.70	#2a2a3a
+submenu/diary/nikki063.tm2.gzx	Chipmunk but / well whatever	10,0,800,300	620,10,780,230	0.95	0.10	0.20	0.75	#a03050			20,10,130,260>#a03050

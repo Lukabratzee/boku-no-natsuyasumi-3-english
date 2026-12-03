@@ -1,0 +1,13 @@
+#fact	value	status	evidence
+title_id	BCJS30010	proved	PS3_GAME/PARAM.SFO TITLE_ID; PS3_DISC.SFB title id BCJS-30010
+region	Japan (BCJS: Blu-ray disc, Japan, first party)	proved	title id prefix; PARAM.SFO TITLE is Japanese
+base_media	disc (category DG)	proved	PARAM.SFO CATEGORY=DG; PS3_DISC.SFB present
+base_version	01.03	proved	PARAM.SFO VERSION; PS3_SYSTEM_VER 01.8000
+param_sfo_sha256	02b42756f254fbe759d49524f324af16f660acc8de913b9a9efb1ba60bc5e053	proved	working copy PS3_GAME/PARAM.SFO
+eboot_bin_sha256	a84df867d2c541c33659f5c9e1c27606f944a92d0d4f1288c3c3451a0d7cd6a8	proved	encrypted SELF (EBOOT.BIN), 8793808 bytes, SCE version 2, key revision 1, header type 1
+eboot_self_app_version	0001000000000000	proved	SELF app_info: authid 1010000001000003, vendor 01000002, self type 4
+eboot_elf_sha256	6cf4eed6442ed089df321a516886ac6ac6a19398ccaa82198762866eeaaa189f	proved	decrypted ELF work/EBOOT.elf, 8791376 bytes = the SELF data length 8791376
+rpcs3_ppu_hash	PPU-9be88bc3716c8778d89aa239c2fe08f7434cbc4d	recorded	RPCS3 log for this EBOOT, as recorded in renderer.md (not recomputed here)
+update_installed	no	proved	RPCS3 dev_hdd0/game/BCJS30010 absent
+update_published	unknown	unresolved	whether an official update exists cannot be checked locally (nothing downloaded)
+working_copy_equals_disc	unknown	unresolved	the original disc folder on the share is not readable from this session; earlier sessions compared 5,065 file sizes (STATUS.md), not hashes

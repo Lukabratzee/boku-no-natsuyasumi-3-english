@@ -1,0 +1,198 @@
+#group	key	count
+container	.bin -> binary	8
+container	.bin.gzx -> gzx>binary	605
+container	.cld.gzx -> gzx>binary	8
+container	.clp.gzx -> gzx>binary	8
+container	.dat -> binary	2
+container	.dat.gzx -> gzx>binary	4
+container	.dds -> DDS	18
+container	.dds.gzx -> gzx>DDS	5
+container	.fff -> binary	1
+container	.fff.gzx -> gzx>binary	1
+container	.fnt -> binary	1
+container	.gnb.gzx -> gzx>binary	10
+container	.gnm.gzx -> gzx>binary	6
+container	.idx -> binary	1
+container	.ini -> ;;==	1
+container	.lst.n3d -> c00a	2
+container	.lst.n3d -> c04a	2
+container	.lst.n3d -> c15a	2
+container	.lst.n3d -> c31a	2
+container	.lst.n3d -> f01h	1
+container	.lst.n3d -> f01l	1
+container	.lst.n3d -> f01m	1
+container	.lst.n3d -> i000	1
+container	.lst.n3d -> kusa	3
+container	.lst.n3d -> m001	1
+container	.lst.n3d -> m002	1
+container	.lst.n3d -> m017	1
+container	.lst.n3d -> m033	1
+container	.lst.n3d -> m049	1
+container	.lst.n3d -> m065	1
+container	.lst.n3d -> m068	1
+container	.lst.n3d -> m081	1
+container	.lst.n3d -> m084	1
+container	.lst.n3d -> m097	1
+container	.lst.n3d -> m100	1
+container	.lst.n3d -> m110	1
+container	.lst.n3d -> m113	1
+container	.lst.n3d -> m123	1
+container	.lst.n3d -> obj0	1
+container	.lst.n3d -> obj3	1
+container	.mpk -> binary	1
+container	.mpp -> binary	1
+container	.mpp.gzx -> gzx>binary	2
+container	.n3d -> binary	685
+container	.n3d.gzx -> gzx>binary	50
+container	.n3s -> binary	10
+container	.n3s.gzx -> gzx>binary	23
+container	.n3w -> binary	1
+container	.png -> binary	5
+container	.rep -> binary	4
+container	.rep.gzx -> gzx>binary	1
+container	.tex -> binary	1
+container	.tex.gzx -> gzx>binary	3
+container	.tm2 -> TIM2	11
+container	.tm2.gzx -> gzx>TIM2	240
+dds_size	1024x256	1
+dds_size	1024x512	34
+dds_size	1280x720	1
+dds_size	128x128	279
+dds_size	128x256	68
+dds_size	128x512	12
+dds_size	128x64	68
+dds_size	140x28	2
+dds_size	16x16	51
+dds_size	2048x1024	17
+dds_size	2048x2048	4
+dds_size	2048x256	1
+dds_size	2048x512	61
+dds_size	256x1024	49
+dds_size	256x128	168
+dds_size	256x256	1488
+dds_size	256x512	178
+dds_size	280x560	2
+dds_size	32x128	9
+dds_size	32x32	15
+dds_size	32x64	6
+dds_size	4096x1024	3
+dds_size	424x600	4
+dds_size	48x160	1
+dds_size	4x4	44
+dds_size	500x500	6
+dds_size	50x1	7
+dds_size	512x1024	41
+dds_size	512x128	42
+dds_size	512x256	201
+dds_size	512x512	554
+dds_size	512x64	3
+dds_size	64x128	8
+dds_size	64x256	13
+dds_size	64x512	6
+dds_size	64x64	258
+dds_size	768x512	1
+dds_size	848x600	8
+dds_size	8x8	8
+duplicates	TIM2 pictures (total)	966
+duplicates	TIM2 pictures distinct	907
+duplicates	TIM2 pictures that repeat an earlier one	59
+duplicates	files with identical decoded bytes (beyond the first)	94
+duplicates	files with identical raw bytes (beyond the first)	69
+file_ext	.: .bin	1
+file_ext	3dmap: .bin.gzx	3
+file_ext	3dmap: .cld.gzx	8
+file_ext	3dmap: .clp.gzx	8
+file_ext	3dmap: .dat.gzx	3
+file_ext	3dmap: .dds.gzx	4
+file_ext	3dmap: .fff.gzx	1
+file_ext	3dmap: .gnb.gzx	10
+file_ext	3dmap: .gnm.gzx	6
+file_ext	3dmap: .mpp.gzx	2
+file_ext	3dmap: .n3d.gzx	48
+file_ext	3dmap: .n3s.gzx	19
+file_ext	3dmap: .rep.gzx	1
+file_ext	3dmap: .tex.gzx	3
+file_ext	3dmap: .tm2.gzx	2
+file_ext	bgm: .bin	2
+file_ext	bgm: .sgb	40
+file_ext	cube: .dds	3
+file_ext	dbgfnt: .dds	1
+file_ext	envstr: .sgd	15
+file_ext	index: .idx	1
+file_ext	insect: .dat	1
+file_ext	map: .bin.gzx	586
+file_ext	model: .bin	2
+file_ext	model: .bin.gzx	1
+file_ext	model: .dds	6
+file_ext	model: .dds.gzx	1
+file_ext	model: .lst.n3d	31
+file_ext	model: .mpp	1
+file_ext	model: .n3d	685
+file_ext	model: .n3d.gzx	2
+file_ext	model: .n3s	10
+file_ext	model: .n3s.gzx	4
+file_ext	model: .tm2	1
+file_ext	movie: .pam	23
+file_ext	onmem: .bin	3
+file_ext	onmem: .sgd	2
+file_ext	submenu: .bin.gzx	12
+file_ext	submenu: .tm2	1
+file_ext	submenu: .tm2.gzx	237
+file_ext	sumo: .dat	1
+file_ext	sumo: .dat.gzx	1
+file_ext	system: .dds	6
+file_ext	system: .fnt	1
+file_ext	system: .ini	1
+file_ext	system: .mpk	1
+file_ext	system: .n3w	1
+file_ext	system: .png	5
+file_ext	system: .rep	4
+file_ext	system: .tex	1
+file_ext	system: .tm2	9
+file_ext	title: .bin.gzx	2
+file_ext	title: .tm2.gzx	1
+file_ext	uw: .bin	1
+file_ext	uw: .bin.gzx	1
+file_ext	uw: .dds	2
+file_ext	uw: .fff	1
+file_ext	voice: .sgb	3229
+image_files_by_status	candidate / stage_texture_keyword	8
+image_files_by_status	candidate / ui_image_unreviewed	36
+image_files_by_status	english / image_translation_reviewed	46
+image_files_by_status	localize / baked_text_known	194
+image_files_by_status	unreviewed / texture_unreviewed	1056
+image_format	DDS	3722
+image_format	PNG	5
+image_format	TIM2	966
+run	decoded MB 3368; complete	1
+skipped	EBOOT	1
+skipped	audio	3286
+skipped	movie (movies.py)	23
+tim2_size	1000x720	1
+tim2_size	100x1	1
+tim2_size	1024x1024	3
+tim2_size	1024x128	2
+tim2_size	1024x2048	1
+tim2_size	1024x256	1
+tim2_size	1024x512	18
+tim2_size	1180x720	1
+tim2_size	1280x720	86
+tim2_size	128x128	2
+tim2_size	1300x600	1
+tim2_size	2048x1024	11
+tim2_size	2048x2048	578
+tim2_size	208x680	16
+tim2_size	432x152	1
+tim2_size	480x364	2
+tim2_size	480x56	1
+tim2_size	50x1	2
+tim2_size	512x256	2
+tim2_size	512x512	3
+tim2_size	56x24	1
+tim2_size	628x73	3
+tim2_size	752x512	128
+tim2_size	768x512	1
+tim2_size	820x720	1
+tim2_size	848x600	97
+tim2_size	88x40	1
+tim2_size	970x600	1

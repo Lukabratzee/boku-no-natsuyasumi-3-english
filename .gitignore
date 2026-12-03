@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.vscode/
+
+# Never commit game data or generated outputs.
+extract/
+work/
+build/
+*.bin
+*.cue
+*.iso
+*.img
+*.pkg
+*.rap
+*.sav
+*.zip
+*.xdelta
+*.vcdiff

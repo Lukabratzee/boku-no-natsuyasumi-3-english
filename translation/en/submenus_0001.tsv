@@ -1,0 +1,55 @@
+#key	en
+settings:0	Config
+clothes:0	Outfit
+clothes:1	Shirts
+clothes:2	Shoes
+clothes:3	Change
+clothes:4	Back
+025d83d3ef	Tackle
+0dcae080cb	Catch
+bd4aa9d14e	Fishing Rigs
+d2c7e0115c	No float: watch a marker on the line for bites.|The simplest, yet deepest way to fish.
+19a13da41a	A lantern fly made to look like a winged bug.|No sinker: a twisted line adds the weight.
+aa9e17b41b	Easy to see bites, but bad for mountain|streams. Casts a bit farther than tight-line.
+47dc639ba5	Taimen
+30f8b435da	Himemasu
+9133e5414f	Amemasu
+02452187b7	Oshorokoma
+869e1498fc	Cherry Salmon
+ae5d8da678	Yamame
+9a6c1c2e7b	Rainbow Trout
+8fdb182f2d	Ugui
+fabf45c87d	Ayu
+7275f42ecd	Hanakajika
+74574e44a5	Fukudojo
+966b695731	Japan's largest freshwater fish. People call it|a phantom fish, and it can live for 20 years!
+6f3b0279ef	A pretty, silver-gleaming trout. Its nickname,|chip, comes from the Ainu language.
+100cb92577	Some head down to the sea, others stay put.|Ones that stay may be called Ezo iwana.
+672a12cf52	Lives way up in the headwaters. A glutton|that eats anything, often in deeper pools.
+6dba670aa6	Grows big at sea, then returns to the river|it was born in. How does it remember? Neat!
+5da0771397	Its kanji read mountain girl. River ones are|males; females go to sea as cherry salmon.
+3614bed060	Brought from America over 100 years ago. A|pretty fish with a bright red side.
+1fe862080e	Red and black stripes mean spawning is near:|that's akahara. Schools swim upriver to spawn.
+6c0afbbe8f	Loves clean streams; dirty ones make it sick.|It lives its whole life in just one year.
+1e6d534415	With bulging eyes and a big mouth, it looks a bit|scary, yet it guards its eggs till they hatch.
+747069e825	Quick to dart into hiding, though if you move its|rock, it sits right still and is easy to spot!
+bd2b46d655	Date caught: oldest first|Date caught: newest first|Type: beetle, butterfly, etc.|Type: butterfly, beetle, etc.|Size: largest first|Size: smallest first|Value: highest first|Original order
+67c0d4583f	Date caught: oldest first|Date caught: newest first|Type: beetle, butterfly, etc.|Type: butterfly, beetle, etc.|Size: largest first|Size: smallest first|Value: highest first|Original order
+5acc3b7014	Sorted the bugs.
+76d5397a9f	From your beetles,
+afd05117f0	please pick 3 Favorites.
+8817dcd15d	Keep them for next time!
+bd04ea83e5	Create a Favorites file|with these 3 beetles?
+subsys:JumboMsg:6	Yes
+subsys:JumboMsg:7	No
+2bbccd625f	Keep picking Favorites?
+9a0c7ebcb5	Select
+eeaacd06e3	Done
+4cad107a82	Write your diary and go to sleep?|Yes|No
+cage_catch:0	Let this bug go?|Yes|No
+cage_catch:1	Keep it|Let it go
+cage_catch:2	Your Bug Cage is full.|Give up on this bug|Put in Jumbo Cage
+cage_catch:3	Both your Bug Cage and|Jumbo Cage are full.
+cage_catch:4	Release a bug or move one|to your Specimen Box to|make some room.
+cage_msg	No room in the Bug Cage.|No room in the Jumbo Cage.|The Specimen Box is full.|Even live bugs can be|kept in the Specimen Box.|No.|0|Release this bug?|Discard this specimen?|Yes|No
+30804a2c58	Class & Name

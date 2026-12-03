@@ -1,0 +1,51 @@
+#key	stage	file	reason_code	detail
+72be8ee2e9	1	stage1_0001	name_unverified	unverified reading: 猪茂別
+f58194c2e2	1	stage1_0002	name_unverified	unverified reading: 大神 / 猪茂別
+177688fb68	1	stage1_0003	name_unverified	unverified reading: 大神
+283af54ff3	1	stage1_0003	name_unverified	unverified reading: 雪野内
+95ea76b743	1	stage1_0003	name_unverified	unverified reading: 楡杏寺
+ee904b1e65	1	stage1_0003	name_todo	良: no reading in the game data
+f7018c3b3a	1	stage1_0003	name_unverified	unverified reading: 雪野内
+01b9ba044d	1	stage1_0004	name_unverified	unverified reading: 大神
+44c0727d2c	1	stage1_0004	name_unverified	unverified reading: 保田
+564d7295b9	1	stage1_0004	name_unverified	unverified reading: 保田
+d8bfd73c6a	1	stage1_0004	name_unverified	unverified reading: 大神
+03a4e7fa99	1	stage1_0005	name_unverified	unverified reading: 大神
+3945aabaa4	1	stage1_0005	name_todo	良: no reading in the game data
+ead8c73464	1	stage1_0005	name_unverified	unverified reading: 大神
+277d9c2a6f	1	stage1_0006	name_todo	良: no reading in the game data
+b5f9be24e9	1	stage1_0008	name_unverified	unverified reading: 楡杏寺
+45bb6b9d23	1	stage1_0009	name_unverified	unverified reading: 保田
+5533bd5791	1	stage1_0009	name_unverified	unverified reading: 大神
+077bfac849	1	stage1_0011	insect_naming_policy	insect species names: naming policy not applied end to end
+1a23b4ee65	1	stage1_0011	insect_naming_policy	insect species names: naming policy not applied end to end
+276a1353ac	1	stage1_0011	insect_naming_policy	insect species names: naming policy not applied end to end
+37a100080f	1	stage1_0011	insect_naming_policy	insect species names: naming policy not applied end to end
+3a5967f913	1	stage1_0011	name_unverified	unverified reading: 保田
+3bec63e1de	1	stage1_0011	insect_naming_policy	insect species names: naming policy not applied end to end
+560e7e30f3	1	stage1_0011	insect_naming_policy	insect species names: naming policy not applied end to end
+62bb9745b4	1	stage1_0011	insect_naming_policy	insect species names: naming policy not applied end to end
+6cd7afaf22	1	stage1_0011	insect_naming_policy	insect species names: naming policy not applied end to end
+738ddbc9a6	1	stage1_0011	insect_naming_policy	insect species names: naming policy not applied end to end
+84c5e32f2e	1	stage1_0011	insect_naming_policy	insect species names: naming policy not applied end to end
+a234cfb854	1	stage1_0011	insect_naming_policy	insect species names: naming policy not applied end to end
+a5c9325972	1	stage1_0011	insect_naming_policy	insect species names: naming policy not applied end to end
+a5cce95a7e	1	stage1_0011	insect_naming_policy	insect species names: naming policy not applied end to end
+a9816b74de	1	stage1_0011	insect_naming_policy	insect species names: naming policy not applied end to end
+b839b4f5aa	1	stage1_0011	insect_naming_policy	insect species names: naming policy not applied end to end
+cabaf3417c	1	stage1_0011	insect_naming_policy	insect species names: naming policy not applied end to end
+cacefd7177	1	stage1_0011	name_unverified	unverified reading: 保田
+cc3fc6a7d0	1	stage1_0011	insect_naming_policy	insect species names: naming policy not applied end to end
+d0e02314c6	1	stage1_0011	insect_naming_policy	insect species names: naming policy not applied end to end
+ddf75d1dec	1	stage1_0011	insect_naming_policy	insect species names: naming policy not applied end to end
+f65f4bfe5c	1	stage1_0011	insect_naming_policy	insect species names: naming policy not applied end to end
+753e58804b	1	stage1_0013	name_unverified	unverified reading: 大神
+546d144af3	1	stage1_0014	name_todo	良: no reading in the game data
+f47a8a2bd0	1	stage1_0014	name_unverified	unverified reading: 大神
+1c13458b55	1	stage1_michi	name_unverified	unverified reading: 保田
+30804a2c58	2	stage2_0001	fixed_cell_budget	クラスと名前 (confirm board heading): no faithful English within the proven cell budget
+31a9592cd6	2	stage2_0001	fixed_cell_budget	キャンセル: no faithful English within the proven cell budget
+88ad388587	2	stage2_0001	fixed_cell_budget	変更 legend: no faithful English within the proven cell budget
+b7897db2b1	2	stage2_0001	fixed_cell_budget	カメラ操作 legend: no faithful English within the proven cell budget
+d20a05bba3	2	stage2_0001	fixed_cell_budget	もどる: no faithful English within the proven cell budget
+settings:0	2	stage2_0001	fixed_cell_budget	設定 title tab: no faithful English within the proven cell budget

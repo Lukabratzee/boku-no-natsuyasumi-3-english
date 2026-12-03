@@ -1,0 +1,551 @@
+#key	en
+36a1a474df	Checking data
+4bbb21ff1b	Loading data
+bbfae61180	Saving data
+713973e2fa	Golden 
+38cdbb5c37	Black 
+c184e5624e	Red 
+b69a948d36	Potato 
+affec70177	Dosanko 
+668081e049	Milky 
+8eae42dc2c	Super 
+b0bde8e1b5	Jumbo 
+d16e27701c	Mighty 
+feb3b099a5	First 
+7a4bda755e	Thunder 
+3dd987d63f	Blazing 
+c23a54e930	Someday 
+d61be7620e	Decent 
+2c041e4d4b	Mystery 
+5b99de5091	Wicked 
+f6465d4392	Miracle 
+f0183d3075	Gorgeous 
+2157f01267	Lonely 
+be8bb52bbb	Galaxy 
+45f5419825	Wind 
+2ce527cbed	Earth 
+4f7d65159f	Crusher 
+ebaf1679e6	Wild 
+0e9994b596	Master 
+c6ed13cbbd	Fearless 
+0cdfc05736	Fickle 
+2f5c18eba8	Little 
+fe50ba2bb1	Casual 
+8fd5086e89	Wistful 
+c86c86479f	Daisetsu 
+bf46d0f796	Kamikiri 
+c21d3b7ca5	Hilltop 
+a317ff7160	Chop 
+1a2841545f	Great 
+f61ccd820a	Princess 
+752743ea92	Hayato 
+47fcdc69f6	Ezo 
+367141ae0f	Kamakiri 
+5e6b0e221c	Torafu 
+f4697f4101	Tough 
+655116319e	Male 
+56712e2b3f	Slim 
+47a5de0973	Plucky 
+324a5b4e12	Sparkly 
+6fbdcbe358	Kanakana 
+af234ee4a5	Jet-Black 
+cbc1059443	Gritty 
+13e1f57ccf	Tenacious 
+084ebb50be	Spin-Spin 
+85104a54d1	1
+98d33a7caa	2
+751be0f25d	3
+4f6f76401c	4
+046ce06b42	5
+186d49ae61	6
+fd45e17046	7
+9e560012b9	8
+97414c7893	9
+643cc9f624	10
+742ca85d51	11
+808c2b0623	Reimiyama 
+b9cf98802d	Reimiyama{38} 
+134a29946c	Reiookuwa 
+ace88838a1	Reioo{38} 
+a73e79f1f0	Reikokuwa 
+6a03516a01	Reinokogiri 
+83a7f1000b	Reinoko{38} 
+4152893d8b	Reiakaashi 
+ae696b718d	Reionikuwa 
+c9a1f215e5	Reihime 
+50326632b0	Reisujikuwa 
+4c8f72f313	Reikabuto 
+edba66d88f	Reikanabun 
+cdd7dffede	Reinokokami 
+531299cb56	Reimiyakami 
+3c0860c6c3	Reiruriboshi 
+962e53de57	Reitorafu 
+cd7523b27a	Reiooruri 
+b3fc6a6ddf	Reikurokata 
+905d302c2f	Reiezokata 
+3fedf1a47a	Reimaimai 
+417a23b7e1	Reiookama 
+deee630ad6	Reiusuba 
+c9828b5e83	Hayamiyama 
+04e21ab42e	Hayamiyama{38} 
+d40e917b3f	Hayaookuwa 
+94bfd6d844	Hayaoo{38} 
+6ae3133d3e	Hayakokuwa 
+8660efc055	Hayanokogiri 
+aa54fb5186	Hayanoko{38} 
+2b6e1335a0	Hayaakaashi 
+27aba3a8db	Hayaonikuwa 
+d6ad6513eb	Hayahime 
+c0ec713510	Hayasujikuwa 
+7038dbb528	Hayakabuto 
+b51156be00	Hayakanabun 
+92a2288efa	Hayanokokami 
+38494d6f90	Hayamiyakami 
+ab4aa4c691	Hayaruriboshi 
+8a9e0f4a6c	Hayatorafu 
+918aa87f99	Hayaooruri 
+1c13fb9b30	Hayakurokata 
+3966272574	Hayaezokata 
+7b64089503	Hayamaimai 
+56cb08c77c	Hayaookama 
+20e5619a11	Hayausuba 
+e334bd4793	Midomiyama 
+756786d6c4	Midomiyama{38} 
+714cfb16b5	Midoookuwa 
+a6224d86a7	Midooo{38} 
+409e98fd20	Midokokuwa 
+491837f497	Midonokogiri 
+155df97bcf	Midonoko{38} 
+e7acc9a900	Midoakaashi 
+3f18696e88	Midoonikuwa 
+aa6a967cdb	Midohime 
+4d9680be56	Midosujikuwa 
+e4bfb205b0	Midokabuto 
+14f51d992e	Midokanabun 
+68d95954f2	Midonokokami 
+5d9240303f	Midomiyakami 
+c6955dd79d	Midoruriboshi 
+36a1b9e407	Midotorafu 
+bcdd848dca	Midoooruri 
+b12b2d89c1	Midokurokata 
+89eea660e7	Midoezokata 
+06aa771279	Midomaimai 
+25c702f812	Midoookama 
+ab85f22bf1	Midousuba 
+6dfa1a3f4e	Ramen
+3acf43db64	Drift Ice
+9a2bd33099	Aurora
+6326e30c40	Sunflower
+efb7fabcb8	Melon
+57c1687bfa	Volcano
+ad723d0646	Flash
+49f581ce00	Hurricane
+069f4673f7	Pro
+cd6a7c1506	Bandit
+4d31c1f9a6	Magnum
+b3cdf478c8	Jet
+98f4446b33	Warrior
+05918ba845	King
+a5e854c5f7	Mask
+3bdc9caeb2	Marimo
+2a586f5eb2	Salmon
+88c1f6bc7e	Bear
+16d943ba5b	Elder
+e339675e52	Pioneer
+8d80e9bc4c	Drifter
+8382a0ad5d	Rocket
+34f3ac710d	Machine
+7547626473	Emperor
+45874c4348	Champ
+821d0e434b	Titan
+6c759f9157	Knight
+4b061285c0	Prince
+7611684650	Yojimbo
+cf4169dbe9	Yokozuna
+4e797e62eb	Ruriboshi
+b579b532f3	Kirisuke
+286652c530	Miyama Jr.
+62446767ff	Miyazo
+c8751e9067	Miyaman
+74ee779560	Kong
+90cdcf414a	Saurus 1
+6b955618a0	Destroyer
+74f87078cf	Megaton
+2030b170d6	Cyclone
+b942d9ee99	Bean
+115937a043	Princess
+23fb822d7c	Muscle
+bd81fc0989	-chan
+86a24fd618	Osamu
+a0bb8740dd	Hikaru
+0ee380b4fe	Buzzer
+19dc7ef1dd	Roly-Poly
+7e97efd721	Unbeaten
+fda529bc5d	Grit
+a08be21476	Mime
+135ec5f8cd	Taro
+7c8f88229d	Samurai
+92381ef374	Doc
+583aca7586	Minister
+1966c3bc36	Shogun
+ae171793f9	Zaemon
+946ff613c9	Rider
+f38ebbeda4	Saurus
+8337deba9a	Gon
+3ccd1bdd8e	Killer
+89961b5394	Don
+fc8d9ccf93	-ra
+73ff05205c	Dawawa
+054604a3b3	-kko
+e433ecf4c2	-cchi
+d142c09f20	Popon
+9e05207bd7	-don
+2e93fbbc56	Karasu Ageha
+30058170b2	Miyama Karasu Ageha
+62a333b1b7	Onaga Ageha{37}
+deed905445	Onaga Ageha{38}
+226c7549e6	Ageha Cho
+6c092bf187	Kiageha
+18148d3860	Hime Gifucho
+a037fd1e1e	Usuba Kicho
+945fa6dd72	Usuba Shirocho
+48490c533b	Hime Usuba Shirocho
+3dbcb0f46c	Ezo Shirocho
+b358007c18	Monshiro Cho
+ef360c2f31	Sujiguro Shirocho
+265471f9a1	Monki Cho
+d90a547d23	Hime Shirocho
+cb41d22cf3	Ezo Hime Shirocho
+4420308092	Janome Cho
+c61cb8285b	Kuro Hikage
+49e43c65e3	Satokimadara Hikage
+fd45b5383c	Ura Janome
+04eb8083cd	Beni Hikage
+d4fb157cdd	Kumoma Beni Hikage
+4f06f2371e	Oomurasaki
+266e3354c7	Gomadara Cho
+bfe97c0764	Komurasaki
+44642a3a9d	Kitateha
+601b12426e	Eru Tateha
+854c116fbf	Hiodoshi Cho
+153100b57f	Kohiodoshi
+82648caff0	Kujaku Cho
+344b6ea1fe	Kiberi Tateha
+008f9b3fc5	Aka Tateha
+7d2bf99b91	Komisuji
+1ca8e2578a	Oomisuji
+4a46f64b18	Futasuji Cho
+13754290ab	Ichimonji Cho
+deb79f9579	Sakahachi Cho
+c0c91851bd	Akamadara
+ba628f681b	Midori Hyomon
+c4f8b4f3c0	Mesuguro Hyomon{37}
+018bc6478a	Mesuguro Hyomon{38}
+9e4e6cbd80	Asahi Hyomon
+d38f20718a	Karafuto Hyomon
+44cf9fc8f1	Torafu Shijimi
+663938d933	Sumomo Shijimi
+c58bf09553	Aka Shijimi
+c461e7156a	Mizuiro Onaga Shijimi
+f136c7986d	Urakuro Shijimi
+be1146db93	Oomidori Shijimi
+8ecd6e6707	Midori Shijimi
+d173335deb	Mesuaka Midori Shijimi{37}
+9a904fd9ac	Mesuaka Midori Shijimi{38}
+714aba1f17	Aino Midori Shijimi
+e6790c46a5	Tsubame Shijimi
+cb27708594	Beni Shijimi
+57636ce722	Hime Shijimi
+9f5801aed7	Asama Shijimi
+d2ac883cbb	Jozan Shijimi
+b583ea593a	Karafuto Ruri Shijimi
+e47da00218	Kabairo Shijimi
+abafbab52e	Goma Shijimi
+b73beae4e1	Ruri Shijimi
+c1f0945e6b	Goishi Shijimi
+f3802612dd	Daimyo Seseri
+d2c3801ecf	Kimadara Seseri
+c4c6430c57	Gin-ichimonji Seseri
+cd0e8208e9	Chamadara Seseri
+927bf2ac40	Miyama Kuwagata{37}
+22512f2dcc	Miyama Kuwagata{38}
+52f7664163	Ookuwagata{37}
+0479ff5429	Ookuwagata{38}
+758312c01b	Kokuwagata
+e5e53c438b	Nokogiri Kuwagata{37}
+4f104ac029	Nokogiri Kuwagata{38}
+daa9439cec	Akaashi Kuwagata
+7b9de2d6e9	Oni Kuwagata
+460ef5a39a	Hime Ookuwagata
+4bff6c3653	Suji Kuwagata
+90554b3d7d	Rhinoceros Beetle
+13c22acb87	Ao Kanabun
+fa7bf02705	Nokogiri Kamikiri
+a9c90dbd7a	Miyama Kamikiri
+67d257d22a	Ruriboshi Kamikiri
+7e240f8806	Torafu Kamikiri
+7515f6b319	Ooruri Osamushi
+e3c2b8f822	Kurokatabiro Osamushi
+ab73541ea9	Ezokatabiro Osamushi
+a643154d01	Ezo Maimaikaburi
+5a5f368c8c	Heike Botaru
+7432885d9a	Kuro Itotonbo
+75e282bd63	Monosashi Tonbo
+da3be01001	Kawa Tonbo
+4ad23757f7	Mukashi Tonbo
+8870384708	Oni Yanma
+013b5789e2	Gin Yanma
+af5cce1e27	Shiokara Tonbo
+c0b50a8246	Natsu Akane
+a0d8e0e90f	Aki Akane
+b5ca6e7227	Mayutate Akane
+efca22d4ff	Hanenaga Fukibatta
+14506be503	Sapporo Fukibatta
+6b8416bcca	Kobane Inago
+81e2a34eed	Inago Modoki
+508f4917cb	Tonosama Batta
+40a9f4e1ac	Kuruma Batta
+16bd12497f	Hina Batta
+454ae550a1	Shoryo Batta
+ddbca7830c	Onbu Batta
+caab0bd06d	Kutsuwamushi
+53277aa070	Hayashino Umaoi
+e43c7b5afe	Kirigirisu
+ec2e9c056b	Hanenaga Kirigirisu
+e5992b7aba	Karafuto Kirigirisu
+eadca9d8cc	Himegisu
+3c782e4153	Ibuki Himegisu
+52bfb4c1e7	Hime Kusakiri
+ba79ab2bae	Tsuyumushi
+3b21681dd0	Ezo Tsuyumushi
+f8f8047ea4	Enma Korogi
+110fe9e450	Ezo Enma Korogi
+4e356a9aeb	Ookamakiri
+d02b72bded	Usuba Kamakiri
+721e271779	Niinii Zemi
+744b586951	Abura Zemi
+a77e50a012	Ezo Zemi
+aa2de9da58	Higurashi
+24e818751d	Minmin Zemi
+e042d1d84e	Tsukutsukuboshi
+4df55e1543	Japanese Crayfish
+ed5272b9d6	Lizard
+db485be0e1	{1592}
+914106cf5f	AKA:
+57b6131ab1	{1593}
+2b324dfe3f	/
+59da8adadf	 caught
+402a69326e	W
+2dce520953	L
+item:4:13	Crayfish
+0x1001c3e8	Taro
+0x1001c3f0	Samurai
+0x1001c3f8	Doc
+0x1001c400	Minister
+0x1001c408	Shogun
+0x1001c410	Zaemon
+0x1001c420	Rider
+0x1001c430	Saurus
+0x1001c440	Gon
+0x1001c448	Killer
+0x1001c458	Don
+0x1001c460	Dawawa
+0x1001c470	-kko
+0x1001c478	-cchi
+0x1001c480	Popon
+0x1001c490	-don
+0x1001c498	Ramen
+0x1001c4a8	Drift Ice
+0x1001c4b0	Aurora
+0x1001c4c0	Sunflower
+0x1001c4d0	Melon
+0x1001c4e0	Volcano
+0x1001c4f0	Flash
+0x1001c4f8	Hurricane
+0x1001c508	Pro
+0x1001c518	Bandit
+0x1001c520	Magnum
+0x1001c530	Jet
+0x1001c540	Warrior
+0x1001c548	King
+0x1001c558	Mask
+0x1001c560	Marimo
+0x1001c570	Salmon
+0x1001c580	Bear
+0x1001c590	Elder
+0x1001c5a0	Pioneer
+0x1001c5b0	Drifter
+0x1001c5c0	Rocket
+0x1001c5d0	Machine
+0x1001c5e0	Emperor
+0x1001c5f0	Champ
+0x1001c600	Titan
+0x1001c608	Knight
+0x1001c618	Prince
+0x1001c628	Yojimbo
+0x1001c638	Yokozuna
+0x1001c640	Ruriboshi
+0x1001c650	Kirisuke
+0x1001c660	Miyama Jr.
+0x1001c670	Miyazo
+0x1001c680	Miyaman
+0x1001c690	Kong
+0x1001c6a0	Saurus 1
+0x1001c6b8	Destroyer
+0x1001c6d0	Megaton
+0x1001c6e0	Cyclone
+0x1001c6f0	Bean
+0x1001c700	Princess
+0x1001c708	Muscle
+0x1001c718	-chan
+0x1001c728	Osamu
+0x1001c738	Hikaru
+0x1001c748	Buzzer
+0x1001c758	Roly-Poly
+0x1001c768	Unbeaten
+0x1001c778	Grit
+0x1001c788	Mime
+0x1001c798	Golden 
+0x1001c7a8	Black 
+0x1001c7b0	Red 
+0x1001c7b8	Potato 
+0x1001c7c8	Dosanko 
+0x1001c7d8	Milky 
+0x1001c7e8	Super 
+0x1001c7f8	Jumbo 
+0x1001c808	Mighty 
+0x1001c818	First 
+0x1001c828	Thunder 
+0x1001c838	Blazing 
+0x1001c848	Someday 
+0x1001c858	Decent 
+0x1001c868	Mystery 
+0x1001c870	Wicked 
+0x1001c880	Miracle 
+0x1001c890	Gorgeous 
+0x1001c8a0	Lonely 
+0x1001c8b0	Galaxy 
+0x1001c8c0	Wind 
+0x1001c8c8	Earth 
+0x1001c8d8	Crusher 
+0x1001c8e8	Wild 
+0x1001c8f8	Master 
+0x1001c908	Fearless 
+0x1001c918	Fickle 
+0x1001c928	Little 
+0x1001c938	Casual 
+0x1001c948	Wistful 
+0x1001c958	Daisetsu 
+0x1001c968	Kamikiri 
+0x1001c978	Hilltop 
+0x1001c988	Chop 
+0x1001c998	Great 
+0x1001c9a8	Princess 
+0x1001c9b8	Hayato 
+0x1001c9c8	Ezo 
+0x1001c9d0	Kamakiri 
+0x1001c9e0	Torafu 
+0x1001c9f0	Tough 
+0x1001ca00	Male 
+0x1001ca10	Slim 
+0x1001ca20	Plucky 
+0x1001ca30	Sparkly 
+0x1001ca40	Kanakana 
+0x1001ca50	Jet-Black 
+0x1001ca60	Gritty 
+0x1001ca70	Tenacious 
+0x1001ca80	Spin-Spin 
+0x1001ca98	Reimiyama 
+0x1001caa8	Reimiyama♀ 
+0x1001cac0	Reiookuwa 
+0x1001cad8	Reioo♀ 
+0x1001cae8	Reikokuwa 
+0x1001caf8	Reinokogiri 
+0x1001cb10	Reinoko♀ 
+0x1001cb20	Reiakaashi 
+0x1001cb38	Reionikuwa 
+0x1001cb50	Reihime 
+0x1001cb60	Reisujikuwa 
+0x1001cb78	Reikabuto 
+0x1001cb88	Reikanabun 
+0x1001cba0	Reinokokami 
+0x1001cbb8	Reimiyakami 
+0x1001cbd0	Reiruriboshi 
+0x1001cbe8	Reitorafu 
+0x1001cbf8	Reiooruri 
+0x1001cc10	Reikurokata 
+0x1001cc28	Reiezokata 
+0x1001cc40	Reimaimai 
+0x1001cc58	Reiookama 
+0x1001cc70	Reiusuba 
+0x1001cc80	Hayamiyama 
+0x1001cc90	Hayamiyama♀ 
+0x1001cca8	Hayaookuwa 
+0x1001ccc0	Hayaoo♀ 
+0x1001ccd0	Hayakokuwa 
+0x1001cce0	Hayanokogiri 
+0x1001ccf8	Hayanoko♀ 
+0x1001cd08	Hayaakaashi 
+0x1001cd20	Hayaonikuwa 
+0x1001cd38	Hayahime 
+0x1001cd48	Hayasujikuwa 
+0x1001cd60	Hayakabuto 
+0x1001cd70	Hayakanabun 
+0x1001cd88	Hayanokokami 
+0x1001cda0	Hayamiyakami 
+0x1001cdb8	Hayaruriboshi 
+0x1001cdd0	Hayatorafu 
+0x1001cde0	Hayaooruri 
+0x1001cdf8	Hayakurokata 
+0x1001ce10	Hayaezokata 
+0x1001ce28	Hayamaimai 
+0x1001ce40	Hayaookama 
+0x1001ce58	Hayausuba 
+0x1001ce68	Midomiyama 
+0x1001ce78	Midomiyama♀ 
+0x1001ce90	Midoookuwa 
+0x1001cea8	Midooo♀ 
+0x1001ceb8	Midokokuwa 
+0x1001cec8	Midonokogiri 
+0x1001cee0	Midonoko♀ 
+0x1001cef0	Midoakaashi 
+0x1001cf08	Midoonikuwa 
+0x1001cf20	Midohime 
+0x1001cf30	Midosujikuwa 
+0x1001cf48	Midokabuto 
+0x1001cf58	Midokanabun 
+0x1001cf70	Midonokokami 
+0x1001cf88	Midomiyakami 
+0x1001cfa0	Midoruriboshi 
+0x1001cfb8	Midotorafu 
+0x1001cfc8	Midoooruri 
+0x1001cfe0	Midokurokata 
+0x1001cff8	Midoezokata 
+0x1001d010	Midomaimai 
+0x1001d028	Midoookama 
+0x1001d040	Midousuba 
+0x1001d050	Miyama Kuwagata♂
+0x1001d070	Miyama Kuwagata♀
+0x1001d090	Ookuwagata♂
+0x1001d0a8	Ookuwagata♀
+0x1001d0c0	Hirata Kuwagata
+0x1001d0d8	Kokuwagata
+0x1001d0e8	Nokogiri Kuwagata♂
+0x1001d108	Nokogiri Kuwagata♀
+0x1001d128	Akaashi Kuwagata
+0x1001d148	Oni Kuwagata
+0x1001d160	Rhinoceros Beetle
+0x1001d170	Rhinoceros Beetle♀
+0x1001d188	Suji Kuwagata
+0x1001d1a0	Hime Ookuwagata
+0x1001d1c0	Ao Kanabun
+0x1001d1d8	Nokogiri Kamikiri
+0x1001d1f8	Miyama Kamikiri
+0x1001d210	Ruriboshi Kamikiri
+0x1001d230	Torafu Kamikiri
+0x1001d248	Ooruri Osamushi
+0x1001d268	Kurokatabiro Osamushi
+0x1001d288	Ezokatabiro Osamushi
+0x1001d2a8	Ezo Maimaikaburi
+0x1001d2c8	Ookamakiri
+0x1001d2e0	Usuba Kamakiri
