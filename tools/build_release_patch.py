@@ -125,6 +125,12 @@ def main():
     assert sha256(ebin) == EBOOT_BIN_SHA256, "the game copy's EBOOT.BIN is not BCJS30010 01.03"
     idx_base = base_of(paths.USRDIR / "index" / "bn3.idx").read_bytes()
     assert sha1(idx_base) == IDX_SHA1, "the game copy's index/bn3.idx is not the disc's"
+    # every base must be the disc's file: a base overwritten earlier without a backup (issue #1: six diary pages
+    # kept as .orig after an English test write) makes a patch nobody with the real disc can apply
+    wrong = [rel for rel, _ in pairs()[1:]
+             if not bn3idx.disc_size_ok(idx_base, Path(rel).name, base_of(paths.USRDIR / rel).stat().st_size)]
+    if wrong: raise SystemExit(f"{len(wrong)} base file(s) are not the disc's (size differs from the original "
+                               f"index/bn3.idx); put the disc's files back first: {wrong[:10]}")
 
     pkg = out / NAME
     if pkg.exists(): shutil.rmtree(pkg)

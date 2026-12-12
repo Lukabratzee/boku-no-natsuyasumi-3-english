@@ -120,6 +120,32 @@ was tested against a clean original-file fixture: all 662 base hashes passed, al
 `.orig` files left behind. The leak scan found no copied 32-byte source-game slices. Live RPCS3 testing of the
 package-staged game copy is the remaining release check.
 
+**Defect in `v0.9.0-playtest`, fixed in `v0.9.1` (GitHub issue #1, 12 Dec).** On a Redump-verified disc, 656 of 662 files
+verify but `submenu/diary/nikki066`, `067`, `068`, `069`, `074` and `077` fail with `not the original`. Cause: on
+21 Nov (commit `3daea1c`, "gemini batch 5, 6 accepted") those six pages were written into the game copy without a
+backup. Later installs kept the already-English files as `.orig`, so the package's base hashes and deltas for them
+start from an English test page, not the disc. Evidence: those six `.orig` files are dated 21 Nov 15:15, are
+reproduced byte-for-byte by `poke.pack` (the 91 other diary originals are not), and are smaller than the sizes in the
+disc's `index/bn3.idx` and `work/disc_filelist.tsv`. All other 5,059 files match the disc's sizes. The original
+fixture in the 3 Dec round trip was copied from the same game copy, so it could not catch this. Guards added:
+`install.py` and `build_release_patch.py` now refuse any base whose size differs from the original `bn3.idx`
+(`bn3idx.disc_size_ok`).
+
+Fix (12 Dec, `v0.9.1`):
+- Restored the game copy, then copied the six files from the original disc folder. A SHA-1 compare of
+  all 5,065 files then showed the game copy byte-identical to the disc.
+- Rebuilt: 661 files, `install.py --check` clean, 658 `bn3.idx` sizes. The six pages are now drawn over the
+  Japanese originals, checked visually.
+- `build_release_patch.py --version v0.9.1`: 661 deltas (7.4 MB), zip 6,480,109 bytes, SHA-256
+  `12596de3e4fa899f35c9ba700991218248994acbb55b853f2c6567967006f4fb`. All 660 data files are reproduced
+  byte-for-byte and the leak scan found 0 copied slices.
+- Round trip with the fixture copied **straight from the disc folder**, and the package extracted from the zip:
+  662/662 manifest base hashes match the disc; 661 files plus `bn3.idx` are byte-identical to `build/`; a re-apply
+  works; `--restore` returns the disc's files with nothing left behind.
+- Live in RPCS3 after applying the zip: boot, English title menu, save list, the Aug 15 save at breakfast with
+  outlined English dialogue. Then `--restore`.
+
+
 ### Base and target
 - Base: the game copy and decrypted EBOOT in section 1. Check their hashes first, because a patch made against any
   other base will not apply. The hashes of every original file the build touches can be listed from the game copy

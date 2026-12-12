@@ -41,11 +41,22 @@ def with_sizes(idx, changes):
     return bytes(out)
 
 
+def disc_size_ok(idx, name, size):
+    """True if the disc's table has a file record `name` of `size` bytes (or no record of that name at all).
+    Use with the *original* bn3.idx to check that a file about to be treated as a disc original really is one: on
+    21 Nov 2026 six diary pages were overwritten in the game copy without a backup, later kept as .orig, and the
+    3 Dec release patch was built against them (GitHub issue #1)."""
+    sizes = [r[4] for r in records(idx) if r[1] >> 16 == 0 and r[2] == name]
+    return not sizes or size in sizes
+
+
 def demo():
     names = b"a.bin\0"
     idx = bytearray(b"DFI\0" + struct.pack(">III", 2, 0, 0) + struct.pack(">IIII", 1, 16, 7, 0x10)) + names
     assert records(bytes(idx)) == [(16, 1, "a.bin", 7, 0x10)]
     assert records(with_sizes(bytes(idx), {("a.bin", 0x10): 0x20}))[0][4] == 0x20
+    assert disc_size_ok(bytes(idx), "a.bin", 0x10) and not disc_size_ok(bytes(idx), "a.bin", 0x11)
+    assert disc_size_ok(bytes(idx), "b.bin", 5)
 
 
 if __name__ == "__main__":

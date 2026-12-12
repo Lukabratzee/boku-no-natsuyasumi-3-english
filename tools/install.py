@@ -17,6 +17,8 @@ build/EBOOT.elf -> USRDIR/EBOOT.BIN; build/USRDIR/<path> -> USRDIR/<path> (only 
   menu-record sections 1, 2, 6 byte-identical, those keep their record counts; an English name-grid build may also
   change sections 4, 5 and 7, but only to the exact deterministic output of tools/name_grid.py. After copying, the copy's SHA-1
   must equal the output's.
+- Each file kept (or about to be kept) as <file>.orig must have the size the original index/bn3.idx records for
+  it, so a file overwritten earlier without a backup is never mistaken for the disc's (GitHub issue #1).
 - After installing or restoring, index/bn3.idx (the game's file table, which it sizes load buffers from) is
   regenerated from its original with every replaced file's size; its original is kept as bn3.idx.orig, and it is
   put back when no replaced file differs in size (tools/bn3idx.py).
@@ -191,8 +193,12 @@ def sync_index(check_only=False):
 def install(check_only):
     pairs = targets()
     if not pairs: print("nothing in build/"); return
+    disc_idx = (orig(IDX) if orig(IDX).exists() else IDX).read_bytes()
     for src, dst in pairs:  # verify everything before copying anything
         verify(src, dst)
+        base = orig(dst) if orig(dst).exists() else dst  # what is (or will be) kept as the disc's file
+        assert dst.name == "EBOOT.BIN" or bn3idx.disc_size_ok(disc_idx, dst.name, base.stat().st_size), \
+            f"{base} is not the disc's file (its size differs from the original index/bn3.idx): restore it from the disc"
     for src, dst in pairs:
         rel = dst.relative_to(paths.USRDIR)
         if dst.exists() and sha1(dst) == sha1(src):
