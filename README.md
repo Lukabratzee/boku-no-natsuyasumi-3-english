@@ -54,7 +54,7 @@ to make the game comfortable to play in English while preserving its Japanese se
 Publishing the tools and translation means other players can finally experience it, inspect how it works, and
 help make the English better.
 
-— Luke Clayton, December 2026
+— Lukabratzee, December 2026
 
 ## Translation approach
 
